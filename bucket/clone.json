@@ -1,19 +1,19 @@
 {
-    "version": "0.5.1",
+    "version": "0.5.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gechr/clone/releases/download/v0.5.1/clone_windows_amd64.zip",
+            "url": "https://github.com/gechr/clone/releases/download/v0.5.2/clone_windows_amd64.zip",
             "bin": [
                 "clone.exe"
             ],
-            "hash": "924e370e47d4c8483bcb3f71d47223da78168d41b518eed3fccb79872d408905"
+            "hash": "8a833ddddd36f711b4d161d1afae427e2b4f1c8c4d5984105e0b9812824cc5ef"
         },
         "arm64": {
-            "url": "https://github.com/gechr/clone/releases/download/v0.5.1/clone_windows_arm64.zip",
+            "url": "https://github.com/gechr/clone/releases/download/v0.5.2/clone_windows_arm64.zip",
             "bin": [
                 "clone.exe"
             ],
-            "hash": "fde9deab3ef4eff53323eca13c5f3282222abc33177aa903dd9fd8de416260a1"
+            "hash": "c1e3a270849770f326116c9a9dccfb6cf72f4775d613dcae550b1066d7416e4d"
         }
     },
     "homepage": "https://github.com/gechr/clone",
