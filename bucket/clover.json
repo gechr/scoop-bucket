@@ -1,19 +1,19 @@
 {
-    "version": "0.4.12",
+    "version": "0.4.13",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gechr/clover/releases/download/v0.4.12/clover_windows_amd64.zip",
+            "url": "https://github.com/gechr/clover/releases/download/v0.4.13/clover_windows_amd64.zip",
             "bin": [
                 "clover.exe"
             ],
-            "hash": "53f39b551b128263cec524876f996f275713fb58bba2fdb0f34fd9f586cbfee6"
+            "hash": "144d9679a520519d6a59633ad07f7eeca6f1567591a1cf2aefa7255aece39b94"
         },
         "arm64": {
-            "url": "https://github.com/gechr/clover/releases/download/v0.4.12/clover_windows_arm64.zip",
+            "url": "https://github.com/gechr/clover/releases/download/v0.4.13/clover_windows_arm64.zip",
             "bin": [
                 "clover.exe"
             ],
-            "hash": "b56ff8b985259a43cbf2b34cadab4524b4a4560e3bbd97d57bd20e28162f8f34"
+            "hash": "69bbccba0a8085fff93843afede84f7c17c1809aeed090acad2258ebbae0315c"
         }
     },
     "homepage": "https://github.com/gechr/clover",
