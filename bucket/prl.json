@@ -1,19 +1,19 @@
 {
-    "version": "0.11.4",
+    "version": "0.11.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gechr/prl/releases/download/v0.11.4/prl_windows_amd64.zip",
+            "url": "https://github.com/gechr/prl/releases/download/v0.11.5/prl_windows_amd64.zip",
             "bin": [
                 "prl.exe"
             ],
-            "hash": "cfd742d187a6b93c6b2201c4f6136625e38e12982b4ad8c90a31cc70e245d76d"
+            "hash": "cc807b76b7972389dfb626041b9582239f00d0a86098619d78e2853f4f2ece71"
         },
         "arm64": {
-            "url": "https://github.com/gechr/prl/releases/download/v0.11.4/prl_windows_arm64.zip",
+            "url": "https://github.com/gechr/prl/releases/download/v0.11.5/prl_windows_arm64.zip",
             "bin": [
                 "prl.exe"
             ],
-            "hash": "184f6f264e0b7fdae5bf3c5ee2082c5b61b37946cf7f6fb20d81e0bd7fc5f22c"
+            "hash": "630ed081f326c2fe5368a26fcfcd773e4c77e0e5eb912d370ba770e3a7968833"
         }
     },
     "homepage": "https://github.com/gechr/prl",
